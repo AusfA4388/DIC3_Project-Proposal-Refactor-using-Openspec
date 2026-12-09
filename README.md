@@ -5,6 +5,7 @@
 > 國立中興大學 物聯網數據分析與應用 · 期末專題
 > DIC3：Project Proposal Refactor using OpenSpec
 > DIC4：Overleaf Draft for Conference using MCP and OpenSpec
+> DIC5：Proposed Scheme with Advanced Core Techniques
 > 作者：侯佳旻（7114056115）｜小組成員：陳柏安、陳威碩、陳沐德、古富綿
 > 狀態：Proposal 階段（尚未實作）
 > AI 使用聲明：本專題使用 Claude（Anthropic）協助文獻搜尋、文件與論文撰寫及 OpenSpec 規格轉換；所有文獻已逐一查核出處，內容經本人檢視。
@@ -30,6 +31,16 @@
 | — | MCP | 以 Overleaf MCP（`@mjyoo2/overleaf-mcp`）讓 Claude Desktop 讀寫 Overleaf 專案 | [`paper/OVERLEAF_MCP.md`](paper/OVERLEAF_MCP.md) |
 | 2 | OpenSpec on GitHub | 新增 change `add-ieee-conference-draft`：論文的 proposal、spec（8 條 requirement）、design、tasks | [`openspec/changes/add-ieee-conference-draft/`](openspec/changes/add-ieee-conference-draft/) |
 
+## DIC5 作業對照
+
+| 作業要求 | 完成內容 | 位置 |
+|---|---|---|
+| AI 技術成功路徑 | 三條路線與本專題定位 | [`docs/dic5/01-success-path.md`](docs/dic5/01-success-path.md) |
+| 潛在技術 + Article Summary Table | 8 篇文獻，附採用判斷 | [`docs/dic5/02-potential-techniques.md`](docs/dic5/02-potential-techniques.md) |
+| Intro／Related Work／Proposed Scheme | 加入進階核心技術的 v2 方案 | [`docs/dic5/03-paper-sections.md`](docs/dic5/03-paper-sections.md) |
+| 資訊圖表 | A4 橫式 | [`docs/dic5/infographic.png`](docs/dic5/infographic.png) |
+| MIT 網課互動 | MIT 6.S191 對應與 AI 教案 | [`docs/dic5/04-mit-course.md`](docs/dic5/04-mit-course.md) |
+
 ## 核心概念
 
 > 演算法負責精確，機器學習負責機率，LLM 負責情境，風控負責說不，人負責按下確認。
@@ -50,6 +61,7 @@
 ├── DESIGN.md                      ← 系統設計入口（指向 openspec/）
 ├── paper/                         ← DIC4：IEEE 會議論文初稿（LaTeX）與 Overleaf MCP 說明
 ├── docs/
+│   ├── dic5/                      ← DIC5：成功路徑、潛在技術、Proposed Scheme v2、資訊圖表
 │   ├── proposal/                  ← DIC3 重構後的提案內容
 │   │   ├── 00-core-definition.md  ← A–F、5 Cores、3 Trade-offs、10 Details
 │   │   ├── 01-introduction.md     ← Introduction（A2Z G–L）

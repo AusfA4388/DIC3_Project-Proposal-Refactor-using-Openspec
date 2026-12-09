@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>DIC5 Infographic</title>
+<style>
+:root{--ink:#14213d;--muted:#56607a;--line:#d5dae6;--navy:#1b2a5c;--a:#0f766e;--b:#7c3aed;--c:#c2410c;--d:#334155;--soft:#f4f6fb;--good:#047857;--goodbg:#e3f6ee;--cmp:#1d4ed8;--cmpbg:#e6eeff;--opt:#a16207;--optbg:#fdf3d8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1754px;height:1240px;background:#fff;color:var(--ink);font:13px/1.38 "Noto Sans CJK TC","Noto Sans TC",sans-serif;padding:22px 26px;overflow:hidden}
+header{display:flex;align-items:center;justify-content:space-between;background:var(--navy);color:#fff;border-radius:10px;padding:12px 20px;margin-bottom:12px}
+header h1{font-size:26px;letter-spacing:.5px}
+header .sub{font-size:13px;color:#cfd6ee;text-align:right;line-height:1.5}
+.grid{display:grid;grid-template-columns:1.18fr 1fr;gap:12px;height:1122px}
+.col{display:flex;flex-direction:column;gap:12px;min-height:0}
+.card{border:1.5px solid var(--line);border-radius:9px;padding:10px 13px;background:#fff;min-height:0}
+.card h2{font-size:16px;display:flex;align-items:center;gap:8px;margin-bottom:7px;color:var(--navy)}
+.no{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:14px;flex:none}
+.tag{font-size:11px;font-weight:600;color:var(--muted);margin-left:auto}
+.lane{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:8px;margin:6px 0}
+.lane .name{font-weight:700;font-size:13px;padding:6px 8px;border-radius:6px;color:#fff;text-align:center;line-height:1.25}
+.track{position:relative;height:46px;border-bottom:3px solid currentColor}
+.ms{position:absolute;bottom:-8px;transform:translateX(-50%);text-align:center;font-size:11px;white-space:nowrap;color:var(--ink)}
+.ms i{display:block;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid currentColor;margin:3px auto 0}
+.ms.on i{background:currentColor}
+.ms.cand i{border-style:dashed}
+.ms b{display:block;font-size:11px}
+.ms small{display:block;color:var(--muted);font-size:10px}
+.years{display:grid;grid-template-columns:118px 1fr;gap:8px;font-size:11px;color:var(--muted)}
+.years div:last-child{position:relative;height:14px}
+.years span{position:absolute;transform:translateX(-50%)}
+.pos{margin-top:8px;background:var(--soft);border-radius:7px;padding:7px 10px;font-size:12.5px;display:flex;gap:10px;align-items:center}
+.pos b{color:var(--navy)}
+.legend{font-size:11px;color:var(--muted);display:flex;gap:14px;margin-top:3px}
+table{width:100%;border-collapse:collapse;font-size:12.2px}
+th{background:var(--soft);text-align:left;padding:4px 6px;border-bottom:1.5px solid var(--line);font-size:11.5px;white-space:nowrap}
+td{padding:6px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.v{display:inline-block;font-weight:700;font-size:11px;padding:1px 7px;border-radius:999px;white-space:nowrap}
+.v.ok{background:var(--goodbg);color:var(--good)}.v.cmp{background:var(--cmpbg);color:var(--cmp)}.v.opt{background:var(--optbg);color:var(--opt)}
+.arch{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;font-size:11.5px}
+.layer{border-radius:7px;padding:6px;background:var(--soft)}
+.layer .lt{font-weight:700;font-size:11.5px;margin-bottom:4px;color:var(--navy)}
+.mod{background:#fff;border:1.5px solid var(--line);border-radius:6px;padding:4px 6px;margin-bottom:4px;line-height:1.3}
+.mod.up{border-color:var(--good);background:#f1fbf6}
+.mod.new{border:1.5px dashed var(--opt);background:#fffbef}
+.mod b{display:block;font-size:11.5px}
+.mod em{font-style:normal;color:var(--good);font-weight:700}
+.mod.new em{color:var(--opt)}
+.rule{margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.box{background:var(--navy);color:#fff;border-radius:8px;padding:8px 11px}
+.box h3{font-size:12.5px;color:#cfd6ee;margin-bottom:4px;font-weight:600}
+.box .f{font-size:15.5px;font-weight:700;line-height:1.5}
+pre{font:11px/1.38 "DejaVu Sans Mono",monospace;background:#0e1838;color:#dbe3ff;border-radius:8px;padding:8px 10px;white-space:pre}
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.road div{background:var(--soft);border-radius:7px;padding:7px 9px;font-size:12px}
+.road b{display:block;color:var(--navy);font-size:12.5px;margin-bottom:2px}
+.mit{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;font-size:11.8px}
+.mit div{border:1.5px solid var(--line);border-radius:7px;padding:6px 8px}
+.mit b{color:var(--navy)}
+.must{border-color:var(--navy)!important}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;font-size:12px}
+.why div{border-left:4px solid var(--navy);background:var(--soft);padding:6px 8px;border-radius:0 6px 6px 0}
+.why b{display:block}
+footer{position:absolute;bottom:10px;left:26px;right:26px;font-size:10.5px;color:var(--muted);display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<header>
+  <h1>DIC5｜Hybrid TPA-Agent 的 AI 技術成功路徑與進階核心技術</h1>
+  <div class="sub">物聯網數據分析與應用 · 期末專題<br>侯佳旻 7114056115 · 2026-12</div>
+</header>
+
+<div class="grid">
+<div class="col">
+
+  <section class="card">
+    <h2><span class="no">1</span>AI 技術成功路徑：三條路線，本專題站在交會點<span class="tag">Success path</span></h2>
+    <div class="years"><div></div><div>
+      <span style="left:2%">1997</span><span style="left:20%">2001</span><span style="left:38%">2012</span><span style="left:52%">2016–17</span><span style="left:66%">2020–22</span><span style="left:80%">2024–25</span><span style="left:95%">2026+</span>
+    </div></div>
+    <div class="lane" style="color:var(--a)"><div class="name" style="background:var(--a)">A 樹模型<br><small>表格特徵</small></div>
+      <div class="track">
+        <div class="ms" style="left:20%"><b>Random Forest</b><small>Boosting</small><i></i></div>
+        <div class="ms" style="left:52%"><b>XGBoost</b><small>KDD 2016</small><i></i></div>
+        <div class="ms" style="left:70%"><b>樹模型仍勝 DL</b><small>表格資料</small><i></i></div>
+        <div class="ms on" style="left:94%"><b>勝率引擎 2.2</b><small>+ 校準</small><i></i></div>
+      </div></div>
+    <div class="lane" style="color:var(--b)"><div class="name" style="background:var(--b)">B 序列模型<br><small>K 線時序</small></div>
+      <div class="track">
+        <div class="ms" style="left:3%"><b>LSTM</b><small>1997</small><i></i></div>
+        <div class="ms" style="left:38%"><b>CNN / AlexNet</b><small>2012</small><i></i></div>
+        <div class="ms" style="left:54%"><b>Transformer</b><small>2017</small><i></i></div>
+        <div class="ms" style="left:79%"><b>Chronos · TimesFM</b><small>Kronos（K 線）</small><i></i></div>
+        <div class="ms cand" style="left:95%"><b>對照組</b><small>候選</small><i></i></div>
+      </div></div>
+    <div class="lane" style="color:var(--c)"><div class="name" style="background:var(--c)">C 語言模型<br><small>推理與知識</small></div>
+      <div class="track">
+        <div class="ms" style="left:54%"><b>Transformer</b><small>2017</small><i></i></div>
+        <div class="ms" style="left:65%"><b>GPT-3 · RAG</b><small>2020</small><i></i></div>
+        <div class="ms" style="left:75%"><b>CoT · ReAct</b><small>2022–23</small><i></i></div>
+        <div class="ms" style="left:85%"><b>Multi-agent</b><small>交易代理人</small><i></i></div>
+        <div class="ms on" style="left:96%"><b>推理 3.2</b><small>LLM+確定性</small><i></i></div>
+      </div></div>
+    <div class="legend"><span>● 已採用</span><span>◌ 候選技術</span><span>○ 里程碑</span></div>
+    <div class="pos">📍 <span><b>本專題定位</b>：確定性演算法（空間結構）＋ 路線 A（機率）＋ 路線 C（情境推理）的交會點，屬於 2025 年起的「LLM + 確定性模組」混合式代理人分支。路線 B 的 TSFM 在金融報酬上增益小而不穩，列為對照組。</span></div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">2</span>為什麼每個判斷交給不同技術<span class="tag">Positioning</span></h2>
+    <div class="why">
+      <div><b>空間結構 → 確定性演算法</b>需可重現；委託單堆積有市場機制解釋 [5]</div>
+      <div><b>勝率 W → XGBoost</b>表格特徵最穩；現成 TSFM 在日報酬上普遍不如樹模型 [P4][P15]</div>
+      <div><b>情境推理 → LLM</b>擅長語意與解釋，但數值與機率不可靠 [14]</div>
+      <div><b>最終決策 → 確定性風控</b>準確率高 ≠ 獲利，需同時看 W 與 RR [7]</div>
+    </div>
+  </section>
+
+  <section class="card" style="flex:1">
+    <h2><span class="no">3</span>潛在技術 Article Summary Table<span class="tag">Potential techniques</span></h2>
+    <table>
+      <tr><th>Ref.</th><th>Year</th><th>技術</th><th>Dataset</th><th>Findings</th><th>Limitation</th><th>判斷</th></tr>
+      <tr><td>[P14] Kronos</td><td>2025</td><td>K 線 tokenizer + 自回歸預訓練</td><td>45 交易所、120 億+ K 線</td><td>RankIC 比最佳 TSFM 高 93%；波動度 MAE −9%</td><td>多為作者自評</td><td><span class="v cmp">對照組</span></td></tr>
+      <tr><td>[P15] Rahimikia</td><td>2025</td><td>Chronos、TimesFM 零樣本／微調／預訓練</td><td>94 市場日報酬 1990–2023</td><td>現成 TSFM 普遍差；多數輸給 CatBoost</td><td>未計成本；單變量</td><td><span class="v ok">支持 XGBoost</span></td></tr>
+      <tr><td>[P16] Noguer i Alonso</td><td>2026</td><td>TimesFM-2.5、Moirai-2.0、Chronos-2</td><td>5 檔美股 2014–2026</td><td>贏 8/10，但相對隨機漫步增益小而零星</td><td>測試期約 200 天</td><td><span class="v ok">支持 XGBoost</span></td></tr>
+      <tr><td>[P20] Niculescu-Mizil</td><td>2005</td><td>Platt／Isotonic 機率校準</td><td>8 個分類問題</td><td>提升樹機率偏移，校準後最佳之一</td><td>未涵蓋金融漂移</td><td><span class="v ok">採用</span></td></tr>
+      <tr><td>[P18] Aich（TCP）</td><td>2025</td><td>滾動 conformal + 線上調整</td><td>多種金融資產</td><td>分布漂移下仍維持校準覆蓋率</td><td>針對報酬區間</td><td><span class="v ok">採用</span></td></tr>
+      <tr><td>[P19] JSONSchemaBench</td><td>2025</td><td>JSON Schema 約束解碼</td><td>1 萬個真實 schema</td><td>6 種框架在效率、支援、品質差異明顯</td><td>非金融領域</td><td><span class="v ok">採用</span></td></tr>
+      <tr><td>[P21] Gupta</td><td>2025</td><td>集成學習 + HMM 投票</td><td>總經與技術指標</td><td>市場狀態可用於建構交易策略</td><td>非以獲利為目標</td><td><span class="v opt">選用</span></td></tr>
+      <tr><td>[6] López de Prado</td><td>2018</td><td>Triple-barrier、Meta-labeling</td><td>—</td><td>ML 專注判斷是否執行既有訊號</td><td>專書</td><td><span class="v ok">採用</span></td></tr>
+    </table>
+    <div style="margin-top:9px;font-weight:700;color:var(--navy);font-size:13px">篩選方式：從核心能力的弱點找技術</div>
+    <table style="margin-top:4px">
+      <tr><th>Core</th><th>目前弱點</th><th>候選技術</th></tr>
+      <tr><td>C2 機率</td><td>提升樹機率未校準；W 只是點估計</td><td>Isotonic 校準 + Conformal 區間</td></tr>
+      <tr><td>C2 機率</td><td>沒用到 K 線序列本身的資訊</td><td>Kronos／TSFM（對照組）</td></tr>
+      <tr><td>C3 解耦</td><td>只靠提示詞要求 LLM 輸出 JSON</td><td>JSON Schema 約束解碼</td></tr>
+      <tr><td>C5 降級</td><td>市場狀態突變（Q3-10 黑天鵝）沒有對策</td><td>HMM 市場狀態濾網</td></tr>
+    </table>
+  </section>
+</div>
+
+<div class="col">
+  <section class="card">
+    <h2><span class="no">4</span>Proposed Scheme v2：四層八模組 + 進階核心技術<span class="tag">綠框＝升級　虛線＝新增（選用）</span></h2>
+    <div class="arch">
+      <div class="layer"><div class="lt">L1 輸入與資料</div>
+        <div class="mod"><b>1.1 使用者偏好</b>標的、時間框架、風險 %</div>
+        <div class="mod"><b>1.2 資料接收</b>OHLCV、品質旗標</div></div>
+      <div class="layer"><div class="lt">L2 分析引擎</div>
+        <div class="mod"><b>2.1 供需區引擎</b>確定性區域</div>
+        <div class="mod up"><b>2.2 勝率引擎</b>XGBoost <em>→ Isotonic 校準 → Conformal [W<sub>lo</sub>, W<sub>hi</sub>]</em></div>
+        <div class="mod new"><b>2.3 市場狀態濾網</b><em>HMM：calm／trending／turbulent</em></div>
+        <div class="mod new"><b>2.4 Kronos 對照</b><em>波動度 → ATR 緩衝對照</em></div></div>
+      <div class="layer"><div class="lt">L3 推理與知識</div>
+        <div class="mod"><b>3.1 知識庫</b>KB-001… 價格行為規則</div>
+        <div class="mod up"><b>3.2 推理代理人</b>LLM <em>＋ JSON Schema 約束：無數值欄位</em></div></div>
+      <div class="layer"><div class="lt">L4 風控與輸出</div>
+        <div class="mod up"><b>4.1 決策與風控</b>SL／TP／RR／倉位 <em>＋ 用 W<sub>lo</sub> 與狀態判斷</em></div>
+        <div class="mod"><b>4.2 報告輸出</b>證據鏈 + 人工確認</div></div>
+    </div>
+    <div class="rule">
+      <div class="box"><h3>決策規則 v2（C4）</h3>
+        <div class="f">APPROVED ⇔ W<sub>lo</sub> ≥ 0.55 ∧ RR ≥ 2.0 ∧ 狀態 ≠ turbulent</div>
+        <div style="font-size:12px;color:#cfd6ee">E = W·RR − (1−W)；保守估計也達標才出手</div></div>
+      <pre>{ "context_label": enum[confirmed_retest,
+      suspected_false_breakout, sr_flip, …],
+  "reasoning": string,
+  "cited_rules": ["KB-001", …] }
+→ additionalProperties: false
+→ 沒有價格／機率欄位，LLM 無處輸出數字</pre>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">5</span>2026 → 2028 發展方向與本專題對應<span class="tag">Roadmap</span></h2>
+    <div class="road">
+      <div><b>樹模型持續是表格主力</b>保留 XGBoost，加上機率校準與不確定性 [P4][P15][P20]</div>
+      <div><b>K 線基礎模型待驗證</b>Kronos 列對照組與波動度來源，不取代主模型 [P14][P16]</div>
+      <div><b>代理人走向可驗證</b>結構化輸出 + 風控 + 降級，涵蓋完整交易流程 [12][P19]</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="no">6</span>MIT 6.S191 網課互動學習<span class="tag">introtodeeplearning.com</span></h2>
+    <div class="mit">
+      <div><b>L1 Intro to DL</b><br>感知器、反向傳播：成功路徑起點</div>
+      <div class="must"><b>L2 Sequence Modeling ★</b><br>RNN → LSTM → Transformer：路線 B</div>
+      <div><b>L5 Deep RL</b><br>交易另一條路線：討論為何未採用</div>
+      <div class="must"><b>L6 New Frontiers ★</b><br>LLM 與代理人的限制：路線 C</div>
+    </div>
+    <div style="font-size:12px;margin-top:7px;background:var(--soft);border-radius:7px;padding:6px 9px">💬 <b>AI 教案</b>：每講後先自己回答再問 AI — 「Transformer 為何取代 RNN，卻在股票報酬上輸給 XGBoost？」「JSON Schema 防得了哪些 LLM 幻覺、防不了哪些？」</div>
+  </section>
+
+  <section class="card" style="flex:1">
+    <h2><span class="no">7</span>結論與待決事項<span class="tag">Next</span></h2>
+    <div style="font-size:12.5px;line-height:1.6">
+      <div>✅ <b>技術選擇有文獻支持</b>：勝率用樹模型、推理用受約束 LLM、決策用確定性風控</div>
+      <div>✅ <b>三項採用</b>：機率校準、Conformal 不確定性、JSON Schema 約束輸出</div>
+      <div>🔍 <b>一項對照</b>：Kronos／TSFM　🔧 <b>一項選用</b>：HMM 市場狀態濾網</div>
+      <div>⏳ <b>待小組決定</b>：v2 範圍 → 以新的 OpenSpec change 更新規格與論文</div>
+    </div>
+    <div style="margin-top:8px;display:grid;grid-template-columns:repeat(4,1fr);gap:7px;font-size:11.8px">
+      <div style="background:var(--soft);border-radius:7px;padding:6px 8px"><b style="color:var(--navy)">01 成功路徑</b><br>docs/dic5/01-success-path.md</div>
+      <div style="background:var(--soft);border-radius:7px;padding:6px 8px"><b style="color:var(--navy)">02 文獻表</b><br>docs/dic5/02-potential-techniques.md</div>
+      <div style="background:var(--soft);border-radius:7px;padding:6px 8px"><b style="color:var(--navy)">03 專題段落</b><br>docs/dic5/03-paper-sections.md</div>
+      <div style="background:var(--soft);border-radius:7px;padding:6px 8px"><b style="color:var(--navy)">04 MIT 網課</b><br>docs/dic5/04-mit-course.md</div>
+    </div>
+  </section>
+</div>
+</div>
+<footer><span>Refs：[Pn] docs/dic5/references.md · [n] docs/proposal/references.md</span><span>github.com/AusfA4388/DIC3_Project-Proposal-Refactor-using-Openspec</span></footer>
+</body>
+</html>
